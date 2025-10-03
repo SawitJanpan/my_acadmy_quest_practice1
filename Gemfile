@@ -54,7 +54,7 @@ group :development, :test do
   gem "capybara"
 
   # Coverage unit, integration test
-  gem "selenium-webdriver", "~> 4.15"
+  gem "selenium-webdriver", "~> 4.36"
   gem "simplecov", require: false
 end
 
